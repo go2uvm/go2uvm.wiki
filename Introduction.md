@@ -1,0 +1,5 @@
+Universal Verification Methodology (**UVM**) is an IEEE standard (IEEE 1800.2) originally developed by the Accellera committee. It is getting adopted widely across ASIC design teams. It has taken the Design Verification (DV) field by storm! UVM has been very successful with DV teams. Given the standard way of information flow, well defined test sequencing (in terms of phasing, for instance), UVM is attractive to all electronics design teams.
+
+Engineering teams doing RTL design and FPGA based designs, have looked at UVM and a bit taken back by the complexity of UVM. Also. there are significant challenges in creating full-fledged UVM environment for non-OOP users. For seasoned users, UVM is occasionally seen as bit verbose and provides room to automate skeleton part of typical UVM structure.  
+
+**Go2UVM** is an open-source attempt to bring down the complexity of UVM, ease the pain of creating structured UVM framework quickly. It also adds missing pieces in UVM through open-source contributions.
